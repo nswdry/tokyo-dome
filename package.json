@@ -21,6 +21,7 @@
     "坪"
   ],
   "author": "nswdry",
+  "repository": "github:nswdry/tokyo-dome",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
