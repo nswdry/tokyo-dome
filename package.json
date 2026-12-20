@@ -1,14 +1,26 @@
 {
   "name": "tokyo-dome",
   "version": "1.0.0",
-  "description": "",
+  "description": "面積が東京ドーム何個分かを計算します(m²・ha・km²・坪に対応)",
   "main": "index.js",
+  "bin": {
+    "tokyo-dome": "./cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js"
+  ],
   "scripts": {
     "fix": "prettier --write . && eslint --fix .",
     "lint": "prettier --check . && eslint ."
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "tokyo-dome",
+    "東京ドーム",
+    "area",
+    "坪"
+  ],
+  "author": "nswdry",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
