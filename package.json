@@ -4,7 +4,7 @@
   "description": "面積が東京ドーム何個分かを計算します(m²・ha・km²・坪に対応)",
   "main": "index.js",
   "bin": {
-    "tokyo-dome": "./cli.js"
+    "tokyo-dome": "cli.js"
   },
   "files": [
     "index.js",
@@ -21,7 +21,10 @@
     "坪"
   ],
   "author": "nswdry",
-  "repository": "github:nswdry/tokyo-dome",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nswdry/tokyo-dome.git"
+  },
   "license": "ISC",
   "type": "module",
   "devDependencies": {
