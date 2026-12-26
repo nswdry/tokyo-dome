@@ -9,13 +9,15 @@ const UNITS = {
   tsubo: 400 / 121,
 };
 
+export const UNIT_NAMES = Object.keys(UNITS);
+
 export function toTokyoDome(area, unit = "m2") {
   if (!Number.isFinite(area) || area < 0) {
     throw new RangeError("面積は0以上の数値で指定してください");
   }
   if (!Object.hasOwn(UNITS, unit)) {
     throw new RangeError(
-      `単位は ${Object.keys(UNITS).join(", ")} のどれかで指定してください`,
+      `単位は ${UNIT_NAMES.join(", ")} のどれかで指定してください`,
     );
   }
   return (area * UNITS[unit]) / TOKYO_DOME_AREA;
