@@ -1,6 +1,6 @@
 {
   "name": "tokyo-dome",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "面積が東京ドーム何個分かを計算します(m²・ha・km²・坪に対応)",
   "main": "index.js",
   "bin": {
